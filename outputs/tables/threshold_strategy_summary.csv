@@ -1,0 +1,7 @@
+model,threshold,precision,recall,f1,pr_auc,true_negatives,false_positives,false_negatives,true_positives,strategy
+Random Forest,0.1,0.9420423183072677,0.997564539698003,0.969008753252898,0.998260038165115,72821,126,5,2048,"Aggressive fraud control: higher recall, more false positives"
+Random Forest,0.2,0.9884113954611299,0.9970774476376035,0.992725509214355,0.998260038165115,72923,24,6,2047,"Aggressive fraud control: higher recall, more false positives"
+Random Forest,0.3,0.9917635658914729,0.9970774476376035,0.994413407821229,0.998260038165115,72930,17,6,2047,"Aggressive fraud control: higher recall, more false positives"
+Random Forest,0.5,0.9961032635168047,0.9961032635168047,0.9961032635168047,0.998260038165115,72939,8,8,2045,Balanced review strategy
+Random Forest,0.7,0.9995112414467253,0.9961032635168047,0.9978043425225664,0.998260038165115,72946,1,8,2045,Balanced review strategy
+Random Forest,0.9,1.0,0.9951290793960058,0.99755859375,0.998260038165115,72947,0,10,2043,"Conservative strategy: fewer false positives, more missed fraud"

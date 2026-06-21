@@ -1,0 +1,6 @@
+metric,value
+total_transactions,300000.0
+fraud_transactions,8213.0
+fraud_rate,0.027376666666666667
+total_amount,64360419151.24
+fraud_amount,12056415427.839998

@@ -1,0 +1,4 @@
+risk_bucket,transaction_count,fraud_count,total_amount,avg_risk_score,fraud_rate,recommended_action
+High,2046,2045,2883127944.57,99.73968464048701,0.9995112414467253,Block / Review
+Medium,18,2,9114257.88,46.34441099907384,0.1111111111111111,Manual Review
+Low,72936,6,13188836321.31,0.294264956124835,8.226390259953932e-05,Approve
